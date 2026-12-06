@@ -1,0 +1,6 @@
+{
+  "name": "blockit — Windows PC Blocker",
+  "description": "Tactile distraction blocker for Windows PC to lock specific websites and social media apps during timed focus sessions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

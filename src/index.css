@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --blockit-bg: #E9E9E8;
+    --blockit-desk: #D8D8D5;
+    --blockit-surface: #FFFFFF;
+    --blockit-pad: #DFDFDE;
+    --blockit-pad-hover: #D6D6D4;
+    --blockit-ink: #4A433F;
+    --blockit-muted: #7C7672;
+    --blockit-outline: #8E8A86;
+    --blockit-orange: #F04E18;
+    --blockit-rust: #9B4426;
+    --blockit-rust-soft: #B97962;
+    --blockit-coral: #E6997E;
+    --blockit-teal: #00939C;
+  }
+
+  body {
+    font-family: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    color: var(--blockit-ink);
+    background-color: var(--blockit-desk);
+    margin: 0;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbar for Windows target lists */
+.blockit-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.blockit-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.blockit-scroll::-webkit-scrollbar-thumb {
+  background: rgba(74, 67, 63, 0.22);
+  border-radius: 9999px;
+}
+
+.blockit-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(74, 67, 63, 0.36);
+}
